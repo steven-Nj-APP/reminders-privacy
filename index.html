@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Privacy Policy — Reminders</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f6f7f5;
+      --surface: #fff;
+      --text: #202521;
+      --muted: #687068;
+      --accent: #315d50;
+      --line: #dde2dc;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #171b18;
+        --surface: #1f2420;
+        --text: #edf1ed;
+        --muted: #adb6af;
+        --accent: #9dc7b5;
+        --line: #343b35;
+      }
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font: 16px/1.7 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    a { color: var(--accent); }
+    .shell { max-width: 860px; margin: 0 auto; padding: 48px 24px 80px; }
+    header {
+      margin-bottom: 28px;
+      padding: 36px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+    }
+    h1 { margin: 0 0 8px; line-height: 1.15; }
+    h2 { margin-top: 42px; line-height: 1.25; }
+    h3 { margin-top: 28px; }
+    p, li { color: var(--muted); }
+    strong { color: var(--text); }
+    .meta { margin: 0; }
+    main {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      padding: 12px 36px 36px;
+    }
+    section { border-bottom: 1px solid var(--line); padding-bottom: 18px; }
+    section:last-child { border-bottom: 0; }
+    .notice {
+      border-left: 4px solid var(--accent);
+      padding: 12px 16px;
+      background: color-mix(in srgb, var(--accent) 8%, transparent);
+    }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <header>
+      <h1>Privacy Policy</h1>
+      <p class="meta"><strong>Reminders</strong> — Effective December 28, 2026 · Last updated December 28, 2026</p>
+    </header>
+    <main>
+      <section>
+        <h2>Who we are</h2>
+        <p>This Privacy Policy explains how Reminders (“Reminders,” “we,” “our,” or “the app”) handles information. If you have questions or privacy requests, contact us at <a href="mailto:FernandezRafaelSteven@gmail.com">FernandezRafaelSteven@gmail.com</a>.</p>
+        <p>Steven.Nj is the developer responsible for Reminders.</p>
+      </section>
+
+      <section>
+        <h2>Summary</h2>
+        <p class="notice">Reminders is designed with local-first privacy. It uses no advertising SDKs, ad identifiers, advertising tracking, or third-party analytics. Your reminder content is stored locally by default, and Google Cloud Sync is optional.</p>
+      </section>
+
+      <section>
+        <h2>Information stored on your device</h2>
+        <p>Reminders uses local storage to keep reminders and related app data available on your device. This may include reminder titles, due dates and times, notes, checklists, tags, list names, attachments, and app preferences.</p>
+        <p>Attachments are stored on the device in the app’s private attachments directory. We do not upload attached files or documents from that directory to Google Cloud Firestore.</p>
+      </section>
+
+      <section>
+        <h2>Optional Google Cloud Sync</h2>
+        <p>If you choose to enable Google Cloud Sync, signed-in account information and the reminder data you choose to sync may be processed and stored by Google Cloud Firestore. Data is associated with your account and is intended to be accessible only to you.</p>
+        <p>Cloud Sync is optional. If it is disabled, your reminders remain local to your device. You can sign out or delete synced account data using the deletion process described below.</p>
+      </section>
+
+      <section>
+        <h2>Smart Assistant and AI-assisted features</h2>
+        <p>When you use Smart Capture, the app may send up to 2,000 characters of text you provide, up to 30 list names, and the local time to the service that provides the feature.</p>
+        <p>When you use Plan Day, the app may send up to 20 reminder titles or due labels, list names, and tags. It explicitly does not send notes, checklists, links, photos, documents, or voice memos.</p>
+        <p>You should not include sensitive or confidential information in text submitted to an AI-assisted feature.</p>
+      </section>
+
+      <section>
+        <h2>Links, images, and attachments</h2>
+        <p>Reminders does not upload local attachment files to Firestore. Remote HTTPS image links may cause your device to contact the third-party host directly when an image is requested. Plain HTTP links and links using local or private IP addresses are blocked.</p>
+        <p>Those third-party hosts may receive standard network information, including your IP address, under their own privacy policies.</p>
+      </section>
+
+      <section>
+        <h2>Permissions</h2>
+        <p>Reminders may request only the permissions needed for features you use:</p>
+        <ul>
+          <li><strong>INTERNET:</strong> to sync data, provide AI-assisted features, or load remote HTTPS images.</li>
+          <li><strong>POST_NOTIFICATIONS:</strong> optional, for reminder notifications.</li>
+          <li><strong>RECEIVE_BOOT_COMPLETED:</strong> to restore appropriate scheduled reminders after a device restart.</li>
+          <li><strong>RECORD_AUDIO:</strong> optional, only for a voice feature you choose to use.</li>
+        </ul>
+        <p>The app does not request broad storage permissions. Image and photo access is handled through the system Photo Picker or a camera intent where supported.</p>
+      </section>
+
+      <section>
+        <h2>Notifications and lock screen</h2>
+        <p>Reminders may display notifications you schedule. You can change notification permissions at any time in your device settings.</p>
+        <p>Reminder content on the lock screen is controlled by the app’s <code>VISIBILITY_PRIVATE</code> setting and your device notification privacy settings.</p>
+      </section>
+
+      <section>
+        <h2>Backups and exports</h2>
+        <p>Device and cloud backup behavior follows the app’s backup and data extraction configuration. Where configured, protected app data is excluded from Android backup and device-to-device transfer based on the app’s <code>backup_rules.xml</code> and <code>data_extraction_rules.xml</code>.</p>
+      </section>
+
+      <section>
+        <h2>Network security</h2>
+        <p>Reminders uses HTTPS-only network communication. Cleartext traffic is disabled.</p>
+      </section>
+
+      <section>
+        <h2>How we use information</h2>
+        <p>We use information to provide and operate Reminders, synchronize data only when you enable it, deliver reminders and notifications you request, provide support, maintain security, and comply with legal obligations.</p>
+      </section>
+
+      <section>
+        <h2>Sharing and disclosure</h2>
+        <p>We do not sell personal information or share reminder content for advertising purposes. We do not use advertising identifiers or third-party analytics SDKs.</p>
+        <p>Information may be disclosed to infrastructure providers necessary to operate the app, when required by law, to protect users or investigate misuse, or in connection with a merger or transfer of the service, subject to applicable law.</p>
+      </section>
+
+      <section>
+        <h2>Retention</h2>
+        <p>Local reminder data remains on your device until you edit or delete it, clear app data, or uninstall the app. Cloud-synchronized data remains until you delete it or submit a deletion request.</p>
+      </section>
+
+      <section>
+        <h2>Your choices and account deletion</h2>
+        <p>In the app, you can edit or delete reminders, disable notifications, sign out, or disable optional Cloud Sync.</p>
+        <p>To delete your account and all associated cloud data outside the app, email <a href="mailto:FernandezRafaelSteven@gmail.com?subject=Reminders%20account%20deletion%20request">FernandezRafaelSteven@gmail.com</a> from the email address associated with your account. Include “Reminders Account Deletion” in the subject and provide enough information for us to locate the account. We may verify ownership before completing the request.</p>
+        <p>After verification, we will delete associated cloud account data within 30 days where feasible. Some data may be retained only when required for security, fraud prevention, or legal obligations.</p>
+      </section>
+
+      <section>
+        <h2>Children’s privacy</h2>
+        <p>Reminders is not directed to children under 13. We do not knowingly collect personal information from children under 13. If you believe a child has provided information through the app, contact us and we will take appropriate action.</p>
+        <p>The app is intended for users age 18 and older unless otherwise permitted in your jurisdiction.</p>
+      </section>
+
+      <section>
+        <h2>International and regional rights</h2>
+        <h3>GDPR / UK GDPR</h3>
+        <p>Where applicable, we process information on the basis of contractual necessity, legitimate interests in operating and securing the app, consent where requested, and legal obligations. You may request access, correction, deletion, restriction, portability, or objection, and may withdraw consent without affecting earlier lawful processing.</p>
+        <h3>California CCPA / CPRA</h3>
+        <p>We do not sell or share personal information as defined by California law for cross-context behavioral advertising. California residents may request information about, access to, correction of, or deletion of their personal information, and will not receive discriminatory treatment for exercising rights.</p>
+      </section>
+
+      <section>
+        <h2>International transfers</h2>
+        <p>If Google Cloud or other providers process data outside your country, information may be transferred internationally. Where required, transfers use appropriate safeguards, such as contractual protections and the provider’s compliance mechanisms.</p>
+      </section>
+
+      <section>
+        <h2>Security</h2>
+        <p>We use reasonable administrative and technical safeguards appropriate to the app, including HTTPS network communication and provider-side security. No system can guarantee absolute security.</p>
+      </section>
+
+      <section>
+        <h2>Changes to this policy</h2>
+        <p>We may update this policy as the app or legal requirements change. We will revise the “Last updated” date above and may provide a more prominent notice for material changes.</p>
+      </section>
+
+      <section>
+        <h2>Contact</h2>
+        <p>Email: <a href="mailto:FernandezRafaelSteven@gmail.com">FernandezRafaelSteven@gmail.com</a></p>
+        <p>Public website: [https://yourdomain.com]</p>
+        <p>Mailing address: [City, State/Region, Country]</p>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
